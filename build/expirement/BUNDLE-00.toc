@@ -1,0 +1,4 @@
+([('expirement',
+   '/Users/landonhaney/Documents/Developer/Python Projects/Flappy '
+   'Bird/dist/expirement',
+   'EXECUTABLE')],)
